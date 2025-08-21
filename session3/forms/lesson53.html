@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"> 
+    <head> 
+        <title> Multi Select Element</title>
+        <style>
+            div{
+                margin: 5px;
+            }
+            label{
+                font-size: 16px;
+                font-weight:800;
+            }
+            form{
+                margin: 10px;
+            }
+            button{
+                background: blue;
+                color: white;
+                padding: 10px;
+                margin: 10px;
+            }
+        </style>
+    </head>
+
+ <body>
+    <form action="dataoutput.html" method="get">
+    <div>
+            <label for="fullName"> Username:  </label>
+            <input type="text" id="fullName" name="fullName" placeholder="Enter Username" required>
+    </div>
+      <div>
+            <label for="auth"> Password:  </label>
+            <input type="password" id="auth" name="auth" required>
+    </div>
+      <div>
+            <label for="cocode"> CC Code:  </label>
+            <input type="text" id="cocode" name="countrycode" value="+91">
+    </div>
+     <div>
+            <label for="email"> Email:  </label>
+            <input type="email" id="email" name="emailId">
+    </div>
+     <div>
+            <label for="favnumber"> Fav Number:  </label>
+            <input type="number" id="favnumber" name="favnumber" min="1" max="10" step="2">
+    </div>
+      <div>
+            <label for="birthdate"> Birth Date:  </label>
+            <input type="date" id="birthdate" name="dob">
+    </div>
+
+    <div>
+        Select your Favorite IPL team/s
+
+        <div>
+            <label for="rcb"> RCB </label>
+            <input type="checkbox" id="rcb" name="rcb">
+        </div>
+
+        <div>
+            <label for="csk"> CSK </label>
+            <input type="checkbox" id="csk" name="csk">
+        </div>
+    </div>
+
+    <div>
+        Please select gender
+        <div>
+            <label for="male"> Male </label>
+            <input type="radio" id="male" name="gender" value="male">
+        </div>
+         <div>
+            <label for="female"> FeMale </label>
+            <input type="radio" id="female" name="gender" value="female">
+        </div>
+
+    <div>
+
+    <div>
+            <label for="city"> Select City </label>
+            <select name="city" id="city" multiple>
+                <option value="bangalore"> Bangalore </option>
+                <option label="Chennai" value="chennai"></option>
+                <option label="Mangalore" value="mangalore"></option>
+            </select>
+     </div>
+  
+
+    <button type="submit"> Submit Data </button>
+    <button type="reset"> Reset Data </button>
+</form>
+ </body>
+
+ </html>

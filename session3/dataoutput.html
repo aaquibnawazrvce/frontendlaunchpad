@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"> 
+    <head> 
+        <title> Form Response   </title>
+    </head>
+    <body>
+      This is test result page
+
+      <div id="serverdata"> </div>
+
+      <script>
+        const dataHolder = document.getElementById('serverdata');
+
+    new URLSearchParams(window.location.search).forEach((value, name) => {
+      const item = document.createElement('div'); // create <div> element
+      item.textContent = `${name}: ${value}`;     // set its content
+      dataHolder.appendChild(item);               // add to container
+    });
+
+      </script>
+
+    </body>
+</html>
